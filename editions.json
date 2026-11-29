@@ -1,8 +1,18 @@
 {
   "site": "The Cyber Crier",
   "url": "https://cybernaturalbc.github.io/cyber-crier/",
-  "updated": "2026-11-28T07:38:58-07:00",
+  "updated": "2026-11-29T07:43:52-07:00",
   "editions": [
+    {
+      "title": "Surrey Police take over the last district; Russia claims 1,017 drones downed; Starlink in Iran's war",
+      "date": "2026-11-29",
+      "type": "daily",
+      "label": "Morning Edition",
+      "path": "daily/2026-11-29-weekend-edition.html",
+      "dek": "Weekend Edition No. 62: SPS takes Guildford-Fleetwood, fires at Russian petrochemical plants, the Washington Post on Iran and Starlink, Spain votes, and showers before a wet Tuesday.",
+      "slug": "2026-11-29-weekend-edition",
+      "published": "2026-11-29T07:43:52-07:00"
+    },
     {
       "title": "Supreme Court upholds Bill 21 and the notwithstanding clause",
       "date": "2026-11-28",
