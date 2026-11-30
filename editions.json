@@ -1,8 +1,18 @@
 {
   "site": "The Cyber Crier",
   "url": "https://cybernaturalbc.github.io/cyber-crier/",
-  "updated": "2026-11-29T07:43:52-07:00",
+  "updated": "2026-11-30T04:43:01-07:00",
   "editions": [
+    {
+      "title": "Hormuz: Iran claims mine hits on three tankers as a U.S. jet destroys a mine-laying drone boat",
+      "date": "2026-11-30",
+      "type": "daily",
+      "label": "Morning Edition",
+      "path": "daily/2026-11-30-morning-edition.html",
+      "dek": "Coastal flood warning for South Surrey and White Rock; Spain's Sánchez quits; Huang heads to Congress; FSD v15 skips HW3.",
+      "slug": "2026-11-30-morning-edition",
+      "published": "2026-11-30T04:43:01-07:00"
+    },
     {
       "title": "Surrey Police take over the last district; Russia claims 1,017 drones downed; Starlink in Iran's war",
       "date": "2026-11-29",
