@@ -1,8 +1,18 @@
 {
   "site": "The Cyber Crier",
   "url": "https://cybernaturalbc.github.io/cyber-crier/",
-  "updated": "2026-11-30T04:43:01-07:00",
+  "updated": "2026-12-01T04:47:57-07:00",
   "editions": [
+    {
+      "title": "Russia fires 40 missiles and about 100 drones at Kyiv, Zaporizhzhia and Odesa; at least 5 dead",
+      "date": "2026-12-01",
+      "type": "daily",
+      "label": "Morning Edition",
+      "path": "daily/2026-12-01-morning-edition.html",
+      "dek": "Ottawa says AI-aided hackers got into federal networks; Gary Collins to review B.C.'s books; Huang faces Congress; drizzle for Cloverdale.",
+      "slug": "2026-12-01-morning-edition",
+      "published": "2026-12-01T04:47:57-07:00"
+    },
     {
       "title": "Hormuz: Iran claims mine hits on three tankers as a U.S. jet destroys a mine-laying drone boat",
       "date": "2026-11-30",
