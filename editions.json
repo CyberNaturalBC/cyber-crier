@@ -1,8 +1,18 @@
 {
   "site": "The Cyber Crier",
   "url": "https://cybernaturalbc.github.io/cyber-crier/",
-  "updated": "2026-12-01T04:47:57-07:00",
+  "updated": "2026-12-02T04:42:31-07:00",
   "editions": [
+    {
+      "title": "Warren Buffett, the 'Oracle of Omaha,' dies at 96",
+      "date": "2026-12-02",
+      "type": "daily",
+      "label": "Morning Edition",
+      "path": "daily/2026-12-02-morning-edition.html",
+      "dek": "Iran's Hormuz mine claims send oil up about 5%; Starlink deorbits about 1,000 satellites; Gaia's 2-billion-star map; a Massey bridge redo.",
+      "slug": "2026-12-02-morning-edition",
+      "published": "2026-12-02T04:42:31-07:00"
+    },
     {
       "title": "Russia fires 40 missiles and about 100 drones at Kyiv, Zaporizhzhia and Odesa; at least 5 dead",
       "date": "2026-12-01",
