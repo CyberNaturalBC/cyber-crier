@@ -1,8 +1,18 @@
 {
   "site": "The Cyber Crier",
   "url": "https://cybernaturalbc.github.io/cyber-crier/",
-  "updated": "2026-12-02T04:42:31-07:00",
+  "updated": "2026-12-03T04:41:47-07:00",
   "editions": [
+    {
+      "title": "AI encryption alarm sinks Bitcoin; Russian drone hits Kyiv mall; B.C. pauses heat-pump rebates",
+      "date": "2026-12-03",
+      "type": "daily",
+      "label": "Morning Edition",
+      "path": "daily/2026-12-03-morning-edition.html",
+      "dek": "Morning Edition, Vol. 1, No. 66: 25 stories, Cloverdale weather, markets and xkcd.",
+      "slug": "2026-12-03-morning-edition",
+      "published": "2026-12-03T04:41:47-07:00"
+    },
     {
       "title": "Warren Buffett, the 'Oracle of Omaha,' dies at 96",
       "date": "2026-12-02",
