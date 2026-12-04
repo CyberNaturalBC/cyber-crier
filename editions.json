@@ -1,8 +1,18 @@
 {
   "site": "The Cyber Crier",
   "url": "https://cybernaturalbc.github.io/cyber-crier/",
-  "updated": "2026-12-03T04:41:47-07:00",
+  "updated": "2026-12-04T04:44:11-07:00",
   "editions": [
+    {
+      "title": "C-39 clears the Commons as Ukraine hits Russia's explosives plant",
+      "date": "2026-12-04",
+      "type": "daily",
+      "label": "Morning Edition",
+      "path": "daily/2026-12-04-morning-edition.html",
+      "dek": "Carney's major-projects bill passes 169-153; Ukrainian drones hit Russia's only HMX/RDX plant as five die at Sarov; Surrey bids for the defence bank.",
+      "slug": "2026-12-04-morning-edition",
+      "published": "2026-12-04T04:44:11-07:00"
+    },
     {
       "title": "AI encryption alarm sinks Bitcoin; Russian drone hits Kyiv mall; B.C. pauses heat-pump rebates",
       "date": "2026-12-03",
