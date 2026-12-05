@@ -1,8 +1,18 @@
 {
   "site": "The Cyber Crier",
   "url": "https://cybernaturalbc.github.io/cyber-crier/",
-  "updated": "2026-12-04T04:44:11-07:00",
+  "updated": "2026-12-05T07:41:47-07:00",
   "editions": [
+    {
+      "title": "Nvidia misses its SEC deadline as Russia targets the Kaniv dam",
+      "date": "2026-12-05",
+      "type": "daily",
+      "label": "Morning Edition",
+      "path": "daily/2026-12-05-weekend-edition.html",
+      "dek": "Nvidia admits control failures and sinks 7.8%; Russian missiles hit the Kaniv dam and Kyiv; B.C. freezes basic ICBC rates to 2028.",
+      "slug": "2026-12-05-weekend-edition",
+      "published": "2026-12-05T07:41:47-07:00"
+    },
     {
       "title": "C-39 clears the Commons as Ukraine hits Russia's explosives plant",
       "date": "2026-12-04",
