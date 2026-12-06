@@ -1,8 +1,18 @@
 {
   "site": "The Cyber Crier",
   "url": "https://cybernaturalbc.github.io/cyber-crier/",
-  "updated": "2026-12-05T07:41:47-07:00",
+  "updated": "2026-12-06T07:43:22-07:00",
   "editions": [
+    {
+      "title": "AI found real weaknesses in internet encryption, Anthropic and OpenAI say",
+      "date": "2026-12-06",
+      "type": "daily",
+      "label": "Morning Edition",
+      "path": "daily/2026-12-06-weekend-edition.html",
+      "dek": "Plus: Ukraine's long-range strikes, Pakistan's Reko Diq mine deal, and a soggy week ahead in Cloverdale",
+      "slug": "2026-12-06-weekend-edition",
+      "published": "2026-12-06T07:43:22-07:00"
+    },
     {
       "title": "Nvidia misses its SEC deadline as Russia targets the Kaniv dam",
       "date": "2026-12-05",
