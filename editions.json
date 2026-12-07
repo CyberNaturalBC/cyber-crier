@@ -1,8 +1,18 @@
 {
   "site": "The Cyber Crier",
   "url": "https://cybernaturalbc.github.io/cyber-crier/",
-  "updated": "2026-12-06T23:53:47-07:00",
+  "updated": "2026-12-07T04:37:14-07:00",
   "editions": [
+    {
+      "title": "Bank of Canada set to hike Wednesday; tankers hit off the UAE; Nvidia delays its report",
+      "date": "2026-12-07",
+      "type": "daily",
+      "label": "Morning Edition",
+      "path": "daily/2026-12-07-morning-edition.html",
+      "dek": "Rate hike expected to 2.75%, oil jumps on Gulf tanker attacks, Nvidia admits control weaknesses, and NASA's Roman telescope shows its first pictures.",
+      "slug": "2026-12-07-morning-edition",
+      "published": "2026-12-07T04:37:14-07:00"
+    },
     {
       "title": "AI found real weaknesses in internet encryption, Anthropic and OpenAI say",
       "date": "2026-12-06",
