@@ -1,8 +1,18 @@
 {
   "site": "The Cyber Crier",
   "url": "https://cybernaturalbc.github.io/cyber-crier/",
-  "updated": "2026-12-07T04:37:14-07:00",
+  "updated": "2026-12-08T04:45:55-07:00",
   "editions": [
+    {
+      "title": "Tesla and SpaceX call off their merger; Tesla sinks 10%",
+      "date": "2026-12-08",
+      "type": "daily",
+      "label": "Morning Edition",
+      "path": "daily/2026-12-08-morning-edition.html",
+      "dek": "Plus: a bomb-threat hoax stops SkyTrain at rush hour, Iran claims tankers hit mines in Hormuz, and NASA's Roman telescope shows its first images.",
+      "slug": "2026-12-08-morning-edition",
+      "published": "2026-12-08T04:45:55-07:00"
+    },
     {
       "title": "Bank of Canada set to hike Wednesday; tankers hit off the UAE; Nvidia delays its report",
       "date": "2026-12-07",
