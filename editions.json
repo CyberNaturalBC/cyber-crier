@@ -1,8 +1,18 @@
 {
   "site": "The Cyber Crier",
   "url": "https://cybernaturalbc.github.io/cyber-crier/",
-  "updated": "2026-12-08T04:45:55-07:00",
+  "updated": "2026-12-09T04:42:00-07:00",
   "editions": [
+    {
+      "title": "Tumbler Ridge ChatGPT logs unsealed; Houthi projectile hits Riyadh tower; rate-hike day",
+      "date": "2026-12-09",
+      "type": "daily",
+      "label": "Morning Edition",
+      "path": "daily/2026-12-09-morning-edition.html",
+      "dek": "Newly public court filings reveal ChatGPT exchanges with the Tumbler Ridge shooter; a Houthi projectile hits Riyadh's Kingdom Centre, injuring 13; the Bank of Canada and Fed are both expected to raise rates today.",
+      "slug": "2026-12-09-morning-edition",
+      "published": "2026-12-09T04:42:00-07:00"
+    },
     {
       "title": "Tesla and SpaceX call off their merger; Tesla sinks 10%",
       "date": "2026-12-08",
