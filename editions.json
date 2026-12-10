@@ -1,8 +1,18 @@
 {
   "site": "The Cyber Crier",
   "url": "https://cybernaturalbc.github.io/cyber-crier/",
-  "updated": "2026-12-09T04:42:00-07:00",
+  "updated": "2026-12-10T04:38:16-07:00",
   "editions": [
+    {
+      "title": "Second atmospheric river and a Cloverdale wind warning; Surrey council moves on a Newton hospital",
+      "date": "2026-12-10",
+      "type": "daily",
+      "label": "Morning Edition",
+      "path": "daily/2026-12-10-morning-edition.html",
+      "dek": "Putin eyes the Donbas and Kaliningrad, Nvidia's CEO takes a $1 salary, and Chandra finds a tight black hole pair.",
+      "slug": "2026-12-10-morning-edition",
+      "published": "2026-12-10T04:38:16-07:00"
+    },
     {
       "title": "Tumbler Ridge ChatGPT logs unsealed; Houthi projectile hits Riyadh tower; rate-hike day",
       "date": "2026-12-09",
