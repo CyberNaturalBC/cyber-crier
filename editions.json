@@ -1,8 +1,18 @@
 {
   "site": "The Cyber Crier",
   "url": "https://cybernaturalbc.github.io/cyber-crier/",
-  "updated": "2026-12-10T04:38:16-07:00",
+  "updated": "2026-12-11T04:38:06-07:00",
   "editions": [
+    {
+      "title": "After the SOGI directive, B.C.'s education minister orders a review of sex-ed materials and two weeks' notice for parents",
+      "date": "2026-12-11",
+      "type": "daily",
+      "label": "Morning Edition",
+      "path": "daily/2026-12-11-morning-edition.html",
+      "dek": "Kyiv car blast kills four amid overnight Russian strikes; Nvidia to rent chips to some cloud providers",
+      "slug": "2026-12-11-morning-edition",
+      "published": "2026-12-11T04:38:06-07:00"
+    },
     {
       "title": "Second atmospheric river and a Cloverdale wind warning; Surrey council moves on a Newton hospital",
       "date": "2026-12-10",
