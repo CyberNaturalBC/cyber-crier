@@ -1,8 +1,18 @@
 {
   "site": "The Cyber Crier",
   "url": "https://cybernaturalbc.github.io/cyber-crier/",
-  "updated": "2026-12-11T04:39:40-07:00",
+  "updated": "2026-12-12T07:45:28-07:00",
   "editions": [
+    {
+      "title": "Blasts at Serbian explosives plant kill at least 7, injure 1,300+; holiday ceasefire deal over Ukraine",
+      "date": "2026-12-12",
+      "type": "daily",
+      "label": "Weekend Edition · Vol. 1, No. 75",
+      "path": "daily/2026-12-12-weekend-edition.html",
+      "dek": "Serbia plant blasts, Trump-Putin holiday truces and a 3,404-prisoner swap, Russian strikes kill 27 on Zaporizhzhia buses, OpenAI's GPT-6.3 Astra, and a soggy Cloverdale Sunday.",
+      "slug": "2026-12-12-weekend-edition",
+      "published": "2026-12-12T07:45:00-07:00"
+    },
     {
       "title": "After the SOGI directive, B.C.'s education minister orders a review of sex-ed materials and two weeks' notice for parents",
       "date": "2026-12-11",
