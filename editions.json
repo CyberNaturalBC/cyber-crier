@@ -1,8 +1,18 @@
 {
   "site": "The Cyber Crier",
   "url": "https://cybernaturalbc.github.io/cyber-crier/",
-  "updated": "2026-12-12T07:45:28-07:00",
+  "updated": "2026-12-13T07:46:36-07:00",
   "editions": [
+    {
+      "title": "Canada and India seal a trade deal",
+      "date": "2026-12-13",
+      "type": "daily",
+      "label": "Morning Edition",
+      "path": "daily/2026-12-13-weekend-edition.html",
+      "dek": "Tariffs cut on 95% of trade; Iran claims Hormuz tanker hits; Russia pounds Ukraine's grid; Whitecaps to host MLS Cup.",
+      "slug": "2026-12-13-weekend-edition",
+      "published": "2026-12-13T07:46:36-07:00"
+    },
     {
       "title": "Blasts at Serbian explosives plant kill at least 7, injure 1,300+; holiday ceasefire deal over Ukraine",
       "date": "2026-12-12",
