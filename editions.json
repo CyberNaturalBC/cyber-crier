@@ -1,8 +1,18 @@
 {
   "site": "The Cyber Crier",
   "url": "https://cybernaturalbc.github.io/cyber-crier/",
-  "updated": "2026-12-14T04:42:18-07:00",
+  "updated": "2026-12-15T04:40:03-07:00",
   "editions": [
+    {
+      "title": "Russia signs on to nine days of holiday truces and the biggest POW swap yet",
+      "date": "2026-12-15",
+      "type": "daily",
+      "label": "Morning Edition",
+      "path": "daily/2026-12-15-morning-edition.html",
+      "dek": "Nvidia halts even legal China chip sales; G20 Trump-Xi talks today; B.C.'s first 9 a.m. dawns.",
+      "slug": "2026-12-15-morning-edition",
+      "published": "2026-12-15T04:40:03-07:00"
+    },
     {
       "title": "Paul Martin, the finance minister who balanced Canada's books and became its 21st prime minister, has died at 88",
       "date": "2026-12-14",
