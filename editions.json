@@ -1,8 +1,18 @@
 {
   "site": "The Cyber Crier",
   "url": "https://cybernaturalbc.github.io/cyber-crier/",
-  "updated": "2026-12-15T04:40:03-07:00",
+  "updated": "2026-12-16T04:39:28-07:00",
   "editions": [
+    {
+      "title": "Russian missiles kill 7 in Kyiv as the biggest prisoner swap rolls on",
+      "date": "2026-12-16",
+      "type": "daily",
+      "label": "Morning Edition",
+      "path": "daily/2026-12-16-morning-edition.html",
+      "dek": "Plus: the Dow erases its 2026 gains, Surrey homicides up 183%, and naked mole rats that breathe through their skin.",
+      "slug": "2026-12-16-morning-edition",
+      "published": "2026-12-16T04:39:28-07:00"
+    },
     {
       "title": "Russia signs on to nine days of holiday truces and the biggest POW swap yet",
       "date": "2026-12-15",
