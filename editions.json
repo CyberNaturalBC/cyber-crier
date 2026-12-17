@@ -1,8 +1,18 @@
 {
   "site": "The Cyber Crier",
   "url": "https://cybernaturalbc.github.io/cyber-crier/",
-  "updated": "2026-12-16T04:39:28-07:00",
+  "updated": "2026-12-17T04:42:21-07:00",
   "editions": [
+    {
+      "title": "Israeli shell hits UN post in the Golan; B.C. deficit tops $14 billion",
+      "date": "2026-12-17",
+      "type": "daily",
+      "label": "Morning Edition",
+      "path": "daily/2026-12-17-morning-edition.html",
+      "dek": "Nepalese peacekeepers killed, a Saudi-linked tanker sunk off Djibouti, Milobar says the deficit will take years to fix, and a record superconductor near 0°C.",
+      "slug": "2026-12-17-morning-edition",
+      "published": "2026-12-17T04:42:21-07:00"
+    },
     {
       "title": "Russian missiles kill 7 in Kyiv as the biggest prisoner swap rolls on",
       "date": "2026-12-16",
