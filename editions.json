@@ -1,8 +1,18 @@
 {
   "site": "The Cyber Crier",
   "url": "https://cybernaturalbc.github.io/cyber-crier/",
-  "updated": "2026-12-17T04:42:21-07:00",
+  "updated": "2026-12-18T04:38:45-07:00",
   "editions": [
+    {
+      "title": "B.C. cancels Massey Tunnel for bridge; Congress overrides Trump's Epstein veto; Kerch rail bridge hit",
+      "date": "2026-12-18",
+      "type": "daily",
+      "label": "Morning Edition",
+      "path": "daily/2026-12-18-morning-edition.html",
+      "dek": "Morning Edition · Vol. 1, No. 81 — 22 stories, 4 war maps, NASA lunar update, Cloverdale weather & markets.",
+      "slug": "2026-12-18-morning-edition",
+      "published": "2026-12-18T04:38:45-07:00"
+    },
     {
       "title": "Israeli shell hits UN post in the Golan; B.C. deficit tops $14 billion",
       "date": "2026-12-17",
