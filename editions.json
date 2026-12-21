@@ -1,8 +1,18 @@
 {
   "site": "The Cyber Crier",
   "url": "https://cybernaturalbc.github.io/cyber-crier/",
-  "updated": "2026-12-20T07:41:04-07:00",
+  "updated": "2026-12-21T04:42:49-07:00",
   "editions": [
+    {
+      "title": "Kerch Bridge ferries, three Hormuz/Gulf ship strikes & Senate AI chip controls",
+      "date": "2026-12-21",
+      "type": "daily",
+      "label": "Morning Edition",
+      "path": "daily/2026-12-21-morning-edition.html",
+      "dek": "Cloverdale 1°C with flurries/showers today and −3°C tonight; Russia ferries Crimea rail riders; UKMTO logs 3 Gulf/Hormuz hits; Senate passes AI chip export controls; SpaceX retries Starship Flight 16.",
+      "slug": "2026-12-21-morning-edition",
+      "published": "2026-12-21T04:42:49-07:00"
+    },
     {
       "title": "Kerch Bridge rail span disabled, Houthis hit Jeddah gas plant, and Starship Flight 16 eyes double catch",
       "date": "2026-12-20",
