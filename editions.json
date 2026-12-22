@@ -1,8 +1,18 @@
 {
   "site": "The Cyber Crier",
   "url": "https://cybernaturalbc.github.io/cyber-crier/",
-  "updated": "2026-12-21T04:42:49-07:00",
+  "updated": "2026-12-22T04:41:06-07:00",
   "editions": [
+    {
+      "title": "Surrey council kills downtown arena; Iran claims Kuwait strike; Starship catches booster",
+      "date": "2026-12-22",
+      "type": "daily",
+      "label": "Morning Edition",
+      "path": "daily/2026-12-22-morning-edition.html",
+      "dek": "Surrey scraps its 10,000-seat arena and Newton library for a tax freeze, Iran's Guard claims a strike on a U.S. Patriot site in Kuwait, and Starship's booster is caught ahead of today's ship-catch attempt.",
+      "slug": "2026-12-22-morning-edition",
+      "published": "2026-12-22T04:41:06-07:00"
+    },
     {
       "title": "Kerch Bridge ferries, three Hormuz/Gulf ship strikes & Senate AI chip controls",
       "date": "2026-12-21",
