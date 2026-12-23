@@ -1,8 +1,18 @@
 {
   "site": "The Cyber Crier",
   "url": "https://cybernaturalbc.github.io/cyber-crier/",
-  "updated": "2026-12-22T04:41:06-07:00",
+  "updated": "2026-12-23T04:41:37-07:00",
   "editions": [
+    {
+      "title": "Morning Edition — Dec. 23, 2026",
+      "date": "2026-12-23",
+      "type": "daily",
+      "label": "Morning Edition · Vol. 1, No. 86",
+      "path": "daily/2026-12-23-morning-edition.html",
+      "dek": "SpaceX's historic Starship double catch, B.C. storm & ferry warnings, Russian strikes before Christmas ceasefire, and S&P downgrades Nvidia.",
+      "slug": "2026-12-23-morning-edition",
+      "published": "2026-12-23T04:45:00-07:00"
+    },
     {
       "title": "Surrey council kills downtown arena; Iran claims Kuwait strike; Starship catches booster",
       "date": "2026-12-22",
