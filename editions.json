@@ -1,8 +1,18 @@
 {
   "site": "The Cyber Crier",
   "url": "https://cybernaturalbc.github.io/cyber-crier/",
-  "updated": "2026-12-23T04:41:37-07:00",
+  "updated": "2026-12-24T04:36:44-07:00",
   "editions": [
+    {
+      "title": "48-Hour Ukraine Christmas Truce Begins as Gulf Shipping Crisis Widens",
+      "date": "2026-12-24",
+      "type": "daily",
+      "label": "Morning Edition",
+      "path": "daily/2026-12-24-morning-edition.html",
+      "dek": "Cloverdale wind warning, Ottawa delays B.C. salmon-farm ban to 2034, and Canadian astronaut Joshua Kutryk's Christmas Eve ISS spacewalk.",
+      "slug": "2026-12-24-morning-edition",
+      "published": "2026-12-24T04:36:44-07:00"
+    },
     {
       "title": "Morning Edition — Dec. 23, 2026",
       "date": "2026-12-23",
