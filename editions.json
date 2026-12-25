@@ -1,8 +1,18 @@
 {
   "site": "The Cyber Crier",
   "url": "https://cybernaturalbc.github.io/cyber-crier/",
-  "updated": "2026-12-24T04:36:44-07:00",
+  "updated": "2026-12-25T04:41:15-07:00",
   "editions": [
+    {
+      "title": "Ukraine Christmas Truce Frays, Canada Cash Rush & B.C. Coastal Flood Statement",
+      "date": "2026-12-25",
+      "type": "daily",
+      "label": "Morning Edition",
+      "path": "daily/2026-12-25-morning-edition.html",
+      "dek": "Kherson strike tests 48-hour truce, Bank of Canada addresses holiday ATM rush, Westham Island Bridge bill tops python3 /home/box/agent-data/agents/af60393f-dc3a-4413-a39b-5e64117102dc/email-paper/publish_site.py \"/home/box/agent-data/agents/af60393f-dc3a-4413-a39b-5e64117102dc/email-paper/public/paper-2026-12-25.public.json\" --type daily --slug 2026-12-25-morning-edition --date 2026-12-25 --title \"Ukraine Christmas Truce Frays, Canada Cash Rush & B.C. Coastal Flood Statement\" --dek \"Kherson strike tests 48-hour truce, Bank of Canada addresses holiday ATM rush, Westham Island Bridge bill tops $10M, and Hubble catches magnetic siphoning.\"0M, and Hubble catches magnetic siphoning.",
+      "slug": "2026-12-25-morning-edition",
+      "published": "2026-12-25T04:41:15-07:00"
+    },
     {
       "title": "48-Hour Ukraine Christmas Truce Begins as Gulf Shipping Crisis Widens",
       "date": "2026-12-24",
