@@ -1,8 +1,18 @@
 {
   "site": "The Cyber Crier",
   "url": "https://cybernaturalbc.github.io/cyber-crier/",
-  "updated": "2026-12-25T04:41:15-07:00",
+  "updated": "2026-12-26T07:37:18-07:00",
   "editions": [
+    {
+      "title": "Russia resumes Kyiv & Ternopil strikes after Christmas truce; Rogers cyber incident; B.C. coastal flood warnings",
+      "date": "2026-12-26",
+      "type": "daily",
+      "label": "Morning Edition",
+      "path": "daily/2026-12-26-weekend-edition.html",
+      "dek": "Boxing Day Weekend Edition: Ukraine post-truce strikes, Finland's Kh-101 intercept, Rogers breach, B.C. coastal flood warnings, and Roman+Euclid cosmology.",
+      "slug": "2026-12-26-weekend-edition",
+      "published": "2026-12-26T07:37:18-07:00"
+    },
     {
       "title": "Ukraine Christmas Truce Frays, Canada Cash Rush & B.C. Coastal Flood Statement",
       "date": "2026-12-25",
