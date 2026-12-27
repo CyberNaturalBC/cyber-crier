@@ -1,8 +1,18 @@
 {
   "site": "The Cyber Crier",
   "url": "https://cybernaturalbc.github.io/cyber-crier/",
-  "updated": "2026-12-26T07:37:18-07:00",
+  "updated": "2026-12-27T07:40:19-07:00",
   "editions": [
+    {
+      "title": "Israel kills Hezbollah's military chief of staff south of Beirut, then pounds the Bekaa",
+      "date": "2026-12-27",
+      "type": "daily",
+      "label": "Morning Edition",
+      "path": "daily/2026-12-27-weekend-edition.html",
+      "dek": "Weekend Edition: Lebanon escalation, Russian strikes kill 10 across Ukraine, Houthi missile debris kills two in Riyadh, AI chatbots cave on medical advice, methanimine on Titan.",
+      "slug": "2026-12-27-weekend-edition",
+      "published": "2026-12-27T07:40:19-07:00"
+    },
     {
       "title": "Russia resumes Kyiv & Ternopil strikes after Christmas truce; Rogers cyber incident; B.C. coastal flood warnings",
       "date": "2026-12-26",
