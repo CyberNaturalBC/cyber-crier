@@ -1,8 +1,18 @@
 {
   "site": "The Cyber Crier",
   "url": "https://cybernaturalbc.github.io/cyber-crier/",
-  "updated": "2026-12-28T08:13:08-07:00",
+  "updated": "2026-12-29T04:41:13-07:00",
   "editions": [
+    {
+      "title": "Trump warns Cuba the U.S. may not be finished",
+      "date": "2026-12-29",
+      "type": "daily",
+      "label": "Morning Edition",
+      "path": "daily/2026-12-29-morning-edition.html",
+      "dek": "Democrats prepare a war powers measure, B.C. extends its avalanche warning, and Russian strikes cut power across Ukraine.",
+      "slug": "2026-12-29-morning-edition",
+      "published": "2026-12-29T04:41:13-07:00"
+    },
     {
       "title": "2026 Year in Review: Wars, Forecasts, Markets, Science, SpaceX & Tesla",
       "date": "2026-12-28",
