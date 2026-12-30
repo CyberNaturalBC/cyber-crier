@@ -1,8 +1,18 @@
 {
   "site": "The Cyber Crier",
   "url": "https://cybernaturalbc.github.io/cyber-crier/",
-  "updated": "2026-12-29T04:41:13-07:00",
+  "updated": "2026-12-30T04:39:02-07:00",
   "editions": [
+    {
+      "title": "Russian barrage cuts Ukrainian power and traps miners hours before New Year's truce",
+      "date": "2026-12-30",
+      "type": "daily",
+      "label": "Morning Edition",
+      "path": "daily/2026-12-30-morning-edition.html",
+      "dek": "Ukraine faces another Russian attack before a holiday truce, Google reports stolen Gemini code, and TransLink offers free New Year's Eve rides.",
+      "slug": "2026-12-30-morning-edition",
+      "published": "2026-12-30T04:39:02-07:00"
+    },
     {
       "title": "Trump warns Cuba the U.S. may not be finished",
       "date": "2026-12-29",
