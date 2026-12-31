@@ -1,8 +1,18 @@
 {
   "site": "The Cyber Crier",
   "url": "https://cybernaturalbc.github.io/cyber-crier/",
-  "updated": "2026-12-30T04:39:02-07:00",
+  "updated": "2026-12-31T04:39:16-07:00",
   "editions": [
+    {
+      "title": "IRAN SAYS IT IS READY FOR WAR AS TRUMP WEIGHS NEW STRIKES AND OIL JUMPS",
+      "date": "2026-12-31",
+      "type": "daily",
+      "label": "Morning Edition",
+      "path": "daily/2026-12-31-morning-edition.html",
+      "dek": "Iran warns it is ready for war, the Ukraine-Russia New Year's truce appears to hold, and B.C. changes rules for private-college student loans.",
+      "slug": "2026-12-31-morning-edition",
+      "published": "2026-12-31T04:39:15-07:00"
+    },
     {
       "title": "Russian barrage cuts Ukrainian power and traps miners hours before New Year's truce",
       "date": "2026-12-30",
