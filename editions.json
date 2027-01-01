@@ -1,8 +1,18 @@
 {
   "site": "The Cyber Crier",
   "url": "https://cybernaturalbc.github.io/cyber-crier/",
-  "updated": "2026-12-31T04:39:16-07:00",
+  "updated": "2027-01-01T04:39:32-07:00",
   "editions": [
+    {
+      "title": "Trump raises tariffs on Canadian vehicles and car parts to 35%",
+      "date": "2027-01-01",
+      "type": "daily",
+      "label": "Morning Edition",
+      "path": "daily/2027-01-01-morning-edition.html",
+      "dek": "Ukraine reports deaths during the New Year's truce, Trump says no Iran strike is imminent, and B.C. starts 2027 with new costs.",
+      "slug": "2027-01-01-morning-edition",
+      "published": "2027-01-01T04:39:32-07:00"
+    },
     {
       "title": "IRAN SAYS IT IS READY FOR WAR AS TRUMP WEIGHS NEW STRIKES AND OIL JUMPS",
       "date": "2026-12-31",
