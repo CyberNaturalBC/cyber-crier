@@ -1,8 +1,18 @@
 {
   "site": "The Cyber Crier",
   "url": "https://cybernaturalbc.github.io/cyber-crier/",
-  "updated": "2027-01-01T04:39:32-07:00",
+  "updated": "2027-01-02T07:36:56-07:00",
   "editions": [
+    {
+      "title": "U.S. and Israel reignite Iran war; Tehran strikes back across the region",
+      "date": "2027-01-02",
+      "type": "daily",
+      "label": "Weekend Edition",
+      "path": "daily/2027-01-02-weekend-edition.html",
+      "dek": "Iran retaliates across the Middle East, Russian strikes black out Kryvyi Rih, and new U.S. cabinet tariffs squeeze a Surrey maker.",
+      "slug": "2027-01-02-weekend-edition",
+      "published": "2027-01-02T07:36:56-07:00"
+    },
     {
       "title": "Trump raises tariffs on Canadian vehicles and car parts to 35%",
       "date": "2027-01-01",
